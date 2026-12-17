@@ -1,0 +1,55 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-12-17 19:08:54.328 Uvicorn server started on :::8501
+2026-12-17 19:08:54.372 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://127.0.0.1:8501
+
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^INDIAVIX: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^INDIAVIX']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^GSPC: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^GSPC']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^N225: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^N225']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$INR=X: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['INR=X']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^INDIAVIX: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^INDIAVIX']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^GSPC: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^GSPC']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$^N225: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['^N225']: possibly delisted; no price data found  (period=5d)
+Cookie/crumb fetch failed (DNSError), continuing without crumb
+$INR=X: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['INR=X']: possibly delisted; no price data found  (period=5d)
+2026-12-17 19:09:33.158 Please replace `st.components.v1.html` with `st.iframe`.
+
+`st.components.v1.html` will be removed after 2026-06-01.
