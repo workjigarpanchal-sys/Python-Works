@@ -1,0 +1,1465 @@
+[
+  {
+    "time": "12:10:24 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "12:23:43 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "12:23:55 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I'm Kaby, your local PC assistant, your activity dashboard is I Matt Locelvoast 4880.  What task can I do for you to name?",
+    "status": "Completed"
+  },
+  {
+    "time": "12:40:28 AM",
+    "category": "Error",
+    "action": "Runtime Exception",
+    "details": "",
+    "status": "Failed"
+  },
+  {
+    "time": "12:48:41 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "12:48:52 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I am Kaby, your local DC assistant, your activity dashboard is I Matt Locelcoast 4880.  What task can I do for you to name?",
+    "status": "Completed"
+  },
+  {
+    "time": "01:09:36 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Hello, what are you doing?",
+    "status": "Completed"
+  },
+  {
+    "time": "01:09:46 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Google.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:09:51 AM",
+    "category": "Browser",
+    "action": "open",
+    "details": "Google",
+    "status": "Completed"
+  },
+  {
+    "time": "01:10:40 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open YouTube.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:10:45 AM",
+    "category": "Browser",
+    "action": "open",
+    "details": "youtube",
+    "status": "Completed"
+  },
+  {
+    "time": "01:10:57 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open youtube.com",
+    "status": "Completed"
+  },
+  {
+    "time": "01:11:02 AM",
+    "category": "Browser",
+    "action": "search",
+    "details": "youtube.com",
+    "status": "Completed"
+  },
+  {
+    "time": "01:40:44 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "User requested personal privacy stop",
+    "status": "Completed"
+  },
+  {
+    "time": "01:48:31 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "01:48:39 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Oh, oh, oh, oh, oh.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:02 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Well done, girl.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:09 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open chrome.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:12 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:23 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Google.com.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:32 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:42 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Facebook.com.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:49:50 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.facebook.com",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:00 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "ah open calculator.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:04 AM",
+    "category": "Application",
+    "action": "Opened calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:15 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open VS code.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:20 AM",
+    "category": "Application",
+    "action": "Opened VS Code",
+    "details": "code",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:30 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "close chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "01:50:46 AM",
+    "category": "Browser",
+    "action": "close_browser",
+    "details": "Window/Tab command",
+    "status": "Completed"
+  },
+  {
+    "time": "01:51:00 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "chrome is not close yet.",
+    "status": "Completed"
+  },
+  {
+    "time": "01:51:05 AM",
+    "category": "Browser",
+    "action": "close_tab",
+    "details": "Window/Tab command",
+    "status": "Completed"
+  },
+  {
+    "time": "01:51:48 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "User requested personal privacy stop",
+    "status": "Completed"
+  },
+  {
+    "time": "03:31:36 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "03:31:52 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "User requested personal privacy stop",
+    "status": "Completed"
+  },
+  {
+    "time": "03:44:52 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "3D Neural HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "03:45:28 AM",
+    "category": "Dashboard",
+    "action": "Opened 3D HUD Dashboard",
+    "details": "http://127.0.0.1:8080",
+    "status": "Completed"
+  },
+  {
+    "time": "03:46:44 AM",
+    "category": "Browser",
+    "action": "search",
+    "details": "music",
+    "status": "Completed"
+  },
+  {
+    "time": "03:46:55 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open the YouTube.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:03 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.youtube.com",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:14 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Incognito.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:18 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab command",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:32 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Chrome.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:35 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:46 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Find.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:47:54 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "find one level",
+    "status": "Completed"
+  },
+  {
+    "time": "03:48:09 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "What is the issue in firewall?",
+    "status": "Completed"
+  },
+  {
+    "time": "03:48:27 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Exhale.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:48:51 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Thank you.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:48:58 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "exit.",
+    "status": "Completed"
+  },
+  {
+    "time": "03:48:58 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "User requested personal privacy stop",
+    "status": "Completed"
+  },
+  {
+    "time": "04:00:57 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:03:08 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:03:17 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open mesh bar.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:03:42 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open dashboard.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:03:44 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:04:29 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open dashboard to browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:04:30 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:08:36 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:09:05 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "group 1 dashboard.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:09:21 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open dashboard.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:09:23 AM",
+    "category": "Browser",
+    "action": "open",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:10:00 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "04:10:37 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:13:07 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:13:13 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "And next one.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:14:43 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:14:48 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "That's work.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:15:15 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:15:38 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:16:03 AM",
+    "category": "System",
+    "action": "Set theme",
+    "details": "light",
+    "status": "Completed"
+  },
+  {
+    "time": "04:16:05 AM",
+    "category": "System",
+    "action": "Set theme",
+    "details": "light",
+    "status": "Completed"
+  },
+  {
+    "time": "04:16:20 AM",
+    "category": "System",
+    "action": "Set theme",
+    "details": "dark",
+    "status": "Completed"
+  },
+  {
+    "time": "04:17:01 AM",
+    "category": "Screen",
+    "action": "OCR Screen Scan",
+    "details": "1258 chars",
+    "status": "Completed"
+  },
+  {
+    "time": "04:17:32 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:17:46 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:18:02 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:18:23 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:18:33 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Go, pun, gromo.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:23:32 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:23:44 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Hello.  Hello.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:24:37 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Go, one, go.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:24:40 AM",
+    "category": "Browser",
+    "action": "search",
+    "details": "how to make a website",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:01 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "One piece we've got.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:10 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "So, one piece in third column.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:19 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Oh, one.  Peaceful.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:30 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "So, one case loop dot com.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:41 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Please look, don't comment.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:26:02 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open base group back home.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:26:11 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "So, fine, it's good work, come.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:28:40 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:29:00 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "For fun, Facebook.com.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:29:02 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.facebook.com",
+    "status": "Completed"
+  },
+  {
+    "time": "04:29:24 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Instagram.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:29:26 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.instagram.com",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:04 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Chrome.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:05 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:20 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Chrome browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:21 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:44 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Calculator.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:30:47 AM",
+    "category": "Application",
+    "action": "Opened Calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "04:32:04 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "OpenNet wins.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:32:17 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open NetBinge.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:32:59 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:33:08 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Chrome.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:33:17 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "04:33:32 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Close Chrome browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:33:32 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Close Chrome browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:34:43 AM",
+    "category": "Browser",
+    "action": "close_browser",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:34:50 AM",
+    "category": "Browser",
+    "action": "close_browser",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:36:36 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Close Chrome browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:36:47 AM",
+    "category": "Browser",
+    "action": "close_browser",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:37:53 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Exit.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:18 AM",
+    "category": "Power",
+    "action": "logout",
+    "details": "Executed logout",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:30 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:37 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:38 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:52 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open browser,",
+    "status": "Completed"
+  },
+  {
+    "time": "04:38:53 AM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab",
+    "status": "Completed"
+  },
+  {
+    "time": "04:39:09 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Firefox, open Firefox.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:39:12 AM",
+    "category": "Application",
+    "action": "Opened firefox",
+    "details": "firefox",
+    "status": "Completed"
+  },
+  {
+    "time": "04:44:38 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:45:14 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open calculator,",
+    "status": "Completed"
+  },
+  {
+    "time": "04:45:25 AM",
+    "category": "Application",
+    "action": "Opened calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "04:45:39 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Close Calculator.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:46:04 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Close Calculator,",
+    "status": "Completed"
+  },
+  {
+    "time": "04:46:11 AM",
+    "category": "Application",
+    "action": "Closed calculator",
+    "details": "Stopped process matching gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "04:50:15 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Gmail.",
+    "status": "Completed"
+  },
+  {
+    "time": "04:50:16 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://mail.google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "04:51:37 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "04:59:53 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:00:00 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "05:02:48 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:05:29 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "05:05:54 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:06:27 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:06:53 AM",
+    "category": "System",
+    "action": "JP Restarted",
+    "details": "Triggered from Nexus HUD",
+    "status": "Completed"
+  },
+  {
+    "time": "05:06:56 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:08:43 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "05:09:31 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:11:47 AM",
+    "category": "System",
+    "action": "JP Shut Down",
+    "details": "Privacy shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "05:11:53 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:15:32 AM",
+    "category": "System",
+    "action": "JP Powered Off",
+    "details": "Stopped via HUD AI OFF button",
+    "status": "Completed"
+  },
+  {
+    "time": "05:15:40 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:16:14 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:17:23 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:17:44 AM",
+    "category": "System Monitor",
+    "action": "Closed Software",
+    "details": "chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "05:17:55 AM",
+    "category": "System Monitor",
+    "action": "Closed Software",
+    "details": "chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "05:22:06 AM",
+    "category": "Application",
+    "action": "Opened calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "05:23:23 AM",
+    "category": "System",
+    "action": "JP Powered Off",
+    "details": "Stopped via HUD AI OFF button",
+    "status": "Completed"
+  },
+  {
+    "time": "05:25:33 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:26:23 AM",
+    "category": "System",
+    "action": "JP Powered Off",
+    "details": "Stopped via HUD AI OFF button",
+    "status": "Completed"
+  },
+  {
+    "time": "05:27:40 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:29:27 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Thank you.",
+    "status": "Completed"
+  },
+  {
+    "time": "05:30:54 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "05:40:56 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:42:06 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Voice Engine online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:52:47 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Clean baseline online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:58:14 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "05:58:48 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:03 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "One, two, one.",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:10 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open calculator.",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:10 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open calculator.",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:11 AM",
+    "category": "Application",
+    "action": "Opened calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:11 AM",
+    "category": "Application",
+    "action": "Opened calculator",
+    "details": "gnome-calculator",
+    "status": "Completed"
+  },
+  {
+    "time": "05:59:22 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "You",
+    "status": "Completed"
+  },
+  {
+    "time": "06:00:01 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:00:32 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Thank you.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:01:45 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I think.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:03:21 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Okay.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:03:22 AM",
+    "category": "System",
+    "action": "Set brightness",
+    "details": "100",
+    "status": "Completed"
+  },
+  {
+    "time": "06:06:34 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:07:16 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Mm-hmm.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:08:01 AM",
+    "category": "System Monitor",
+    "action": "Closed Software",
+    "details": "firefox",
+    "status": "Completed"
+  },
+  {
+    "time": "06:08:18 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:08:24 AM",
+    "category": "System Monitor",
+    "action": "Closed Software",
+    "details": "chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "06:25:59 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:27:36 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:29:19 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:29:44 AM",
+    "category": "Application",
+    "action": "Opened chrome",
+    "details": "google-chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "06:30:27 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Mission.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:30:51 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Thank you.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:31:21 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "every so on.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:32:46 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:34:27 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:34:50 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:35:01 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Thank you so much for watching.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:35:20 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "five people who...",
+    "status": "Completed"
+  },
+  {
+    "time": "06:35:32 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "That's not good",
+    "status": "Completed"
+  },
+  {
+    "time": "06:35:51 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Yeah.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:36:02 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:36:30 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I'm going to eat it.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:36:35 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "We'll be right on the hook.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:36:44 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Please, I'm going to wear a pink.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:36:58 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Good luck, okay?",
+    "status": "Completed"
+  },
+  {
+    "time": "06:37:16 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Maybe.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:37:24 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "you",
+    "status": "Completed"
+  },
+  {
+    "time": "06:37:30 AM",
+    "category": "Browser",
+    "action": "Opened Website",
+    "details": "https://www.google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "06:39:23 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I'm going to be running.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:39:36 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "and having a lot of problems.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:42:26 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "06:42:30 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I think my plan is to be long.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:42:52 AM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Push-to-Talk (Muted)",
+    "status": "Completed"
+  },
+  {
+    "time": "06:42:55 AM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Hands-Free Auto-Listen",
+    "status": "Completed"
+  },
+  {
+    "time": "06:42:59 AM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Push-to-Talk (Muted)",
+    "status": "Completed"
+  },
+  {
+    "time": "06:43:10 AM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Hands-Free Auto-Listen",
+    "status": "Completed"
+  },
+  {
+    "time": "06:43:11 AM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Push-to-Talk (Muted)",
+    "status": "Completed"
+  },
+  {
+    "time": "06:43:21 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "We've done this one without.",
+    "status": "Completed"
+  },
+  {
+    "time": "06:43:22 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "You didn't know this was a workout.  Are you tired?",
+    "status": "Completed"
+  },
+  {
+    "time": "06:43:27 AM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I'm going to go this way.  I'm going to grab it.",
+    "status": "Completed"
+  }
+]

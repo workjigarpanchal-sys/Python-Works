@@ -1,0 +1,30 @@
+[
+  {
+    "time": "12:28:07 AM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "04:25:43 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "09:36:50 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "09:37:03 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "I",
+    "status": "Completed"
+  }
+]

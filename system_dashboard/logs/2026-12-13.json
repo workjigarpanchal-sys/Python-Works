@@ -1,0 +1,16 @@
+[
+  {
+    "time": "03:28:25 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "Nexus 3D HUD & Custom Icon online",
+    "status": "Completed"
+  },
+  {
+    "time": "03:28:29 PM",
+    "category": "Voice",
+    "action": "Switched Voice Mode",
+    "details": "Push-to-Talk (Muted)",
+    "status": "Completed"
+  }
+]

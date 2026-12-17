@@ -1,0 +1,303 @@
+[
+  {
+    "time": "11:10:38 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:14:11 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:19:02 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:20:35 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "chrome",
+    "status": "Completed"
+  },
+  {
+    "time": "11:23:25 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "aaravaiservices.com",
+    "status": "Completed"
+  },
+  {
+    "time": "11:26:03 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "11:29:18 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:31:12 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "11:32:20 PM",
+    "category": "Browser",
+    "action": "search",
+    "details": "google",
+    "status": "Completed"
+  },
+  {
+    "time": "11:34:38 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:36:40 PM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab command",
+    "status": "Completed"
+  },
+  {
+    "time": "11:37:25 PM",
+    "category": "System",
+    "action": "Changed volume",
+    "details": "Set to 50",
+    "status": "Completed"
+  },
+  {
+    "time": "11:41:38 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:43:19 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:44:30 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:44:36 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Okay.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:44:52 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Go to www.google.com.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:44:57 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "www.google.com",
+    "status": "Completed"
+  },
+  {
+    "time": "11:45:09 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Only Google.com of all.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:45:31 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open new tab in Chrome.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:45:35 PM",
+    "category": "Browser",
+    "action": "new_tab",
+    "details": "Window/Tab command",
+    "status": "Completed"
+  },
+  {
+    "time": "11:45:48 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open Watson.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:46:01 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open whatsapp.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:46:18 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "hmm",
+    "status": "Completed"
+  },
+  {
+    "time": "11:46:25 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "We'll find lots of ink room.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:46:37 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Shut down.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:47:32 PM",
+    "category": "Power",
+    "action": "shutdown",
+    "details": "User cancelled",
+    "status": "Cancelled"
+  },
+  {
+    "time": "11:47:45 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Shut down.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:47:58 PM",
+    "category": "Power",
+    "action": "shutdown",
+    "details": "Executed PC shutdown",
+    "status": "Completed"
+  },
+  {
+    "time": "11:48:01 PM",
+    "category": "Error",
+    "action": "Runtime Exception",
+    "details": "Invalid response from ollama chat completions endpoint: 1 validation error for ChatCompletion\nchoices.0.message.role\n  Input should be 'assistant' [type=literal_error, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+    "status": "Failed"
+  },
+  {
+    "time": "11:54:12 PM",
+    "category": "System",
+    "action": "JP Started",
+    "details": "PC booted / JP assistant initialized",
+    "status": "Completed"
+  },
+  {
+    "time": "11:56:02 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open tire box.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:56:27 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open tire pokes browser.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:56:36 PM",
+    "category": "Browser",
+    "action": "open",
+    "details": "tire pokes",
+    "status": "Completed"
+  },
+  {
+    "time": "11:56:46 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "P dash bar.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:57:00 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open jp dashboard",
+    "status": "Completed"
+  },
+  {
+    "time": "11:57:06 PM",
+    "category": "Dashboard",
+    "action": "Opened Activity Dashboard",
+    "details": "http://127.0.0.1:8080",
+    "status": "Completed"
+  },
+  {
+    "time": "11:57:27 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Show me your log.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:57:32 PM",
+    "category": "Dashboard",
+    "action": "Opened Activity Dashboard",
+    "details": "http://127.0.0.1:8080",
+    "status": "Completed"
+  },
+  {
+    "time": "11:57:47 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "Open R of AI.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:58:05 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open arrow ai service",
+    "status": "Completed"
+  },
+  {
+    "time": "11:58:23 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "open a row of ICR VCS.",
+    "status": "Completed"
+  },
+  {
+    "time": "11:59:46 PM",
+    "category": "Voice Input",
+    "action": "Spoken Command",
+    "details": "See you in puppy.",
+    "status": "Completed"
+  }
+]
